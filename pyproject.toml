@@ -12,3 +12,8 @@ dependencies = [
     "seaborn>=0.13.2",
     "tqdm>=4.70.2",
 ]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
