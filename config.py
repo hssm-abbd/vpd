@@ -9,11 +9,13 @@ RAW_HEALTHY_DIR = RAW_DATASET_DIR / "healthy"
 RAW_PATHOLOGICAL_DIR = RAW_DATASET_DIR / "pathological"
 
 # Local project data folders
-DATA_DIR = ROOT_DIR / "data"
-PREPED_DIR = DATA_DIR / "preped"
-MFCC_DIR = DATA_DIR / "mfcc_matrices"
+ML_DATA_DIR = ROOT_DIR / "src" / "ml" / "data"
+DL_DATA_DIR = ROOT_DIR / "src" / "dl" / "data"
 
-# Local CSV files
-HEALTHY_CSV = DATA_DIR / "healthy.csv"
-PATHOLOGICAL_CSV = DATA_DIR / "pathological.csv"
-DEDUPLICATED_PATHOLOGICAL_CSV = DATA_DIR / "deduplicated_pathological.csv"
+PREPED_DIR = ML_DATA_DIR / "preped"
+MFCC_DIR = DL_DATA_DIR / "mfcc_matrices"
+
+# Local CSV files (ML features & metadata)
+HEALTHY_CSV = ML_DATA_DIR / "healthy.csv"
+PATHOLOGICAL_CSV = ML_DATA_DIR / "pathological.csv"
+DEDUPLICATED_PATHOLOGICAL_CSV = ML_DATA_DIR / "deduplicated_pathological.csv"
