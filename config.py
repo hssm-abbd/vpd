@@ -11,6 +11,7 @@ RAW_PATHOLOGICAL_DIR = RAW_DATASET_DIR / "pathological"
 # Local project data folders
 DATA_DIR = ROOT_DIR / "data"
 PREPED_DIR = DATA_DIR / "preped"
+MFCC_DIR = DATA_DIR / "mfcc_matrices"
 
 # Local CSV files
 HEALTHY_CSV = DATA_DIR / "healthy.csv"
