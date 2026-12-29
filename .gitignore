@@ -3,6 +3,9 @@
 venv/
 env/
 
+# Data folders
+data/
+
 # Python cache & bytecode
 __pycache__/
 *.py[cod]
