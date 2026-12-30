@@ -3,6 +3,7 @@ name = "vpd"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "imbalanced-learn>=0.14.2",
     "librosa>=1.0.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
